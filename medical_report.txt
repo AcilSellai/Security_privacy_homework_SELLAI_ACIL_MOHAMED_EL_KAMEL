@@ -1,0 +1,5 @@
+medical report
+Patient:  Patient
+Patient ID: TEST-0001
+Observation: Routine fictional examination!
+Result: No real patient information is included this is just fictional
